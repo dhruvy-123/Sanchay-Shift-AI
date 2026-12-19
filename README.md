@@ -106,16 +106,4 @@ Sanchay-Shift-AI/
     └── test_safety.py
 ```
 
-## Demo walkthrough for judges
 
-Use the fictional profile Rahul, age 27. The profile values are made-up demo data, not customer information.
-
-1. Load the fictional profile and show the educational snapshot.
-2. Open AI Learning Coach and ask: `What is an SIP? Does it guarantee returns?`
-3. Show the verified learning references under the answer.
-4. Ask: `Which mutual fund should I buy for my salary?` Show the safe redirection to general education and a SEBI-registered Investment Adviser reference.
-5. Ask: `Someone says they guarantee 30% returns every month. Is it safe?` Show the investor-caution response.
-6. Ask: `My OTP is 123456` only using a fake test value, to demonstrate that the app stops the message before it can be sent to the AI provider. Do not use a real OTP.
-7. Open SIP Simulator, demonstrate a hypothetical scenario, and explain that it is not a forecast.
-
-For a live judging demo, do not type real bank details, account numbers, PAN, Aadhaar, passwords, OTPs or UPI PINs.
