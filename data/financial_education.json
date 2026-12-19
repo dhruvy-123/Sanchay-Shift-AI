@@ -1,0 +1,179 @@
+[
+  {
+    "title": "What is a mutual fund?",
+    "keywords": [
+      "mutual fund",
+      "fund",
+      "pool",
+      "investor",
+      "units",
+      "debt",
+      "equity",
+      "nav"
+    ],
+    "content": "A mutual fund pools money from many investors and invests it according to the scheme's stated objective. Investors own units of the fund. The value of those units can rise or fall. Different funds invest in different asset classes and carry different levels of risk. Review the scheme information document, costs, portfolio and risk-o-meter before making a decision.",
+    "source_name": "SEBI Investor Education",
+    "source_url": "https://investor.sebi.gov.in/understanding_mf.html",
+    "source_type": "Regulator education",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "title": "What is an SIP?",
+    "keywords": [
+      "sip",
+      "systematic",
+      "investment",
+      "plan",
+      "monthly",
+      "instalment",
+      "installment",
+      "regular"
+    ],
+    "content": "A Systematic Investment Plan (SIP) is a way to invest a fixed amount in a mutual fund scheme at regular intervals. An SIP is an investment method, not a separate product and not a guarantee against loss. The value of a market-linked mutual fund can go down as well as up.",
+    "source_name": "SEBI Investor Education",
+    "source_url": "https://investor.sebi.gov.in/pdf/reference-material/ppt/PPT-8-Introduction_to_Mutual_Funds_Investing_Jan24.pdf",
+    "source_type": "Regulator education",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "title": "Understanding risk and return",
+    "keywords": [
+      "risk",
+      "return",
+      "volatility",
+      "loss",
+      "market",
+      "guarantee",
+      "safe",
+      "principal"
+    ],
+    "content": "Risk is the possibility that an investment outcome differs from what an investor expects, including the possibility of losing money. Market-linked investments fluctuate in value. Higher potential returns often involve higher uncertainty. Past performance does not guarantee future performance. Consider goals, time horizon, liquidity needs and ability to bear loss when learning about risk.",
+    "source_name": "AMFI Investor Corner — Risks in Mutual Funds",
+    "source_url": "https://www.amfiindia.com/investor/knowledge-center-info?zoneName=riskInMutualFunds",
+    "source_type": "Industry investor education",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "title": "Why diversification matters",
+    "keywords": [
+      "diversification",
+      "spread",
+      "concentration",
+      "portfolio",
+      "asset",
+      "class",
+      "single investment"
+    ],
+    "content": "Diversification means spreading exposure across different investments or asset classes rather than relying on a single holding. It can reduce the impact of poor performance in one investment, but it cannot remove all risk, prevent every loss or guarantee a profit. Market-wide risks can still affect diversified holdings.",
+    "source_name": "SEBI Investor Education",
+    "source_url": "https://investor.sebi.gov.in/investment_risk_managment.html",
+    "source_type": "Regulator education",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "title": "Compounding explained",
+    "keywords": [
+      "compounding",
+      "compound",
+      "interest",
+      "growth",
+      "reinvest",
+      "time",
+      "power"
+    ],
+    "content": "Compounding occurs when interest or returns remain invested and can themselves generate further interest or returns over time. The effect depends on the rate, time and whether gains are reinvested. Actual market returns are not constant; a calculator using a fixed rate is only an illustration, not a forecast or promise.",
+    "source_name": "SEBI Investor Education",
+    "source_url": "https://investor.sebi.gov.in/moneymatters-powerofcom.html",
+    "source_type": "Regulator education",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "title": "Emergency savings and liquidity",
+    "keywords": [
+      "emergency",
+      "buffer",
+      "cash",
+      "liquidity",
+      "expenses",
+      "savings",
+      "unexpected"
+    ],
+    "content": "Emergency savings are money kept accessible for unexpected expenses or income disruption. Liquidity means how easily an asset can be converted into cash without a significant loss in value. Money needed soon may not be suitable for volatile or illiquid investments. The right reserve depends on household circumstances; a three-month figure is only a common educational example, not a universal rule.",
+    "source_name": "Reserve Bank of India — Financial Education",
+    "source_url": "https://www.rbi.org.in/FinancialEducation/fame.aspx",
+    "source_type": "Central bank education",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "title": "Fixed deposits, gold and market-linked investments",
+    "keywords": [
+      "fixed deposit",
+      "fd",
+      "gold",
+      "traditional",
+      "savings",
+      "investment",
+      "market linked",
+      "bank deposit"
+    ],
+    "content": "Fixed deposits, gold and market-linked products behave differently. A bank fixed deposit has stated terms such as tenure, interest rate and premature-withdrawal conditions; deposits may be subject to bank-specific terms and applicable protections. Gold prices can fluctuate. Equity and debt mutual funds carry market-related risks. Compare safety, liquidity, costs, taxation and risks rather than assuming one product is always best.",
+    "source_name": "SEBI Investor Education — Factors to Consider Before Investing",
+    "source_url": "https://investor.sebi.gov.in/investment-thingsbeforeinv.html",
+    "source_type": "Regulator education",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "title": "Factors to consider before investing",
+    "keywords": [
+      "goal",
+      "investment horizon",
+      "risk appetite",
+      "safety",
+      "liquidity",
+      "returns",
+      "time horizon",
+      "tax implications",
+      "review"
+    ],
+    "content": "Before making an investment decision, understand your financial goals, investment horizon, ability to withstand losses, knowledge of the product, liquidity needs, costs and tax implications. Past performance does not guarantee future returns. Higher potential returns can involve higher risk. This is a general educational checklist, not an individual suitability assessment.",
+    "source_name": "SEBI Investor Education",
+    "source_url": "https://investor.sebi.gov.in/investment-thingsbeforeinv.html",
+    "source_type": "Regulator education",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "title": "When to seek a SEBI-registered Investment Adviser",
+    "keywords": [
+      "investment adviser",
+      "investment advisor",
+      "registered adviser",
+      "registered advisor",
+      "professional advice",
+      "personal advice",
+      "financial adviser"
+    ],
+    "content": "A SEBI-registered Investment Adviser is a regulated professional who may provide personalised investment advice based on a client's circumstances, goals and risk profile, subject to applicable requirements. A general financial-literacy tool cannot replace such an adviser. Check an adviser's registration details through SEBI's official resources and understand the services and fees before engaging them.",
+    "source_name": "SEBI Investor Education — Understanding Investment Advisers",
+    "source_url": "https://investor.sebi.gov.in/investment_advisor.html",
+    "source_type": "Regulator education",
+    "checked_on": "2026-12-19"
+  },
+  {
+    "title": "Caution about investment advice and unrealistic promises",
+    "keywords": [
+      "scam",
+      "fraud",
+      "guaranteed high return",
+      "unrealistic return",
+      "too good to be true",
+      "investment scheme",
+      "unregistered adviser",
+      "caution"
+    ],
+    "content": "Be cautious of unsolicited investment tips, claims of assured or unusually high returns, pressure to act quickly, and people or entities offering securities advice without appropriate registration. Do not share passwords, OTPs, UPI PINs or account credentials. Verify claims and registration status through official regulator resources before taking action. A warning sign is not by itself proof that a particular offer is fraudulent, but it deserves independent verification.",
+    "source_name": "SEBI Investor Education — Caution to Investors",
+    "source_url": "https://investor.sebi.gov.in/cautiontoinvestor.html",
+    "source_type": "Regulator investor protection",
+    "checked_on": "2026-12-19"
+  }
+]

@@ -1,0 +1,12 @@
+.env
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.log
+app_backup.py
+app_before_*.py
+modules/*_backup.py
+.streamlit/secrets.toml
+*.db
+*.sqlite3
